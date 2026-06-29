@@ -1,0 +1,11 @@
+# Ignore dependencies
+node_modules/
+
+# Ignore local upload folders (adjust based on your backend storage path)
+server/uploads/
+src/assets/uploads/
+public/uploads/
+
+# Ignore environment variables and logs
+.env
+*.log
